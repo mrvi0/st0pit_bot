@@ -57,6 +57,13 @@ def format_item_line(item: Item, streak: int) -> str:
 
 def ensure_reminder_job(application: Application, user: User) -> None:
     job_queue = application.job_queue
+    if job_queue is None:
+        logger.warning(
+            "JobQueue недоступен (вероятно, не установлены extras). "
+            "Напоминания для пользователя %s не будут запланированы.",
+            user.user_id,
+        )
+        return
     name = f"reminder-{user.user_id}"
     for job in job_queue.get_jobs_by_name(name):
         job.schedule_removal()

@@ -1,4 +1,4 @@
-python-telegram-bot[socks]~=20.7
+python-telegram-bot[job-queue,socks]~=20.7
 aiosqlite~=0.19.0
 python-dotenv~=1.0.0
 
