@@ -16,7 +16,7 @@
 1. Склонируйте проект и перейдите в директорию:
 
    ```bash
-   git clone https://github.com/your-account/stop-it.git
+   git clone https://github.com/mrvi0/stop-it.git
    cd stop-it
    ```
 
