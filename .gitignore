@@ -1,0 +1,4 @@
+.env
+/data
+/venv
+/bot/__pycache__
